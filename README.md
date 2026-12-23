@@ -1,5 +1,3 @@
-#include <stdio>
-int main()
-{
-printf("hi");
-}
+# Oi, eu sou o João!
+
+hi
